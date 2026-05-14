@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">NammaHomeStay</string>
+    <string name="btn_view_menu">View Menu</string>
+    <string name="btn_nearby_places">Nearby Places</string>
+    <string name="btn_call">Call</string>
+    <string name="btn_message">Message</string>
+    <string name="btn_book_now">BOOK NOW</string>
+</resources>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Absolute Core Colors -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Backgrounds - We use pure white and very light gray for maximum clarity -->
+    <color name="appBackground">#FFFFFF</color>
+    <color name="surfaceWhite">#FFFFFF</color>
+    <color name="backgroundLinen">#FDFBF7</color>
+
+    <!-- BRANDING - High contrast dark green and earth brown -->
+    <color name="brandPrimary">#0D2B1D</color> <!-- Very Dark Forest Green -->
+    <color name="brandSecondary">#1B4332</color>
+    <color name="brandAccent">#5D4037</color> <!-- Dark Earthy Brown -->
+
+    <!-- TEXT - Explicitly FORCED BLACK for maximum visibility -->
+    <!-- This ensures users can see fonts easily as requested -->
+    <color name="textPrimary">#000000</color> <!-- Absolute Black for all main text -->
+    <color name="textSecondary">#1A1A1A</color> <!-- Near Black for labels -->
+    <color name="textMuted">#555555</color> <!-- Dark Gray for unselected items -->
+
+    <!-- Navigation Colors -->
+    <color name="navIndicator">#E8F5E9</color> <!-- Very light green background for active tab -->
+    <color name="navActive">#000000</color> <!-- Black for active icons/text -->
+    <color name="navInactive">#555555</color> <!-- Gray for inactive icons/text -->
+
+    <!-- Compatibility Mappings (Fixes "Resource Not Found" errors) -->
+    <color name="cream">#FFFFFF</color>
+    <color name="primaryGreen">#0D2B1D</color>
+    <color name="darkGreen">#0D2B1D</color>
+    <color name="darkBrown">#000000</color>
+    <color name="lightBrown">#D7CCC8</color>
+    <color name="textDark">#000000</color>
+    <color name="textMain">#000000</color>
+    <color name="accentGold">#5D4037</color>
+</resources>

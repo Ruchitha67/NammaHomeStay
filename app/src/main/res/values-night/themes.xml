@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Force the same elegant light theme even in dark mode to preserve brand visibility -->
+    <style name="Base.Theme.NammaHomeStay" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/brandPrimary</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:windowBackground">@color/appBackground</item>
+        <item name="android:textColorPrimary">@color/textPrimary</item>
+        <item name="android:textColorSecondary">@color/textSecondary</item>
+        <item name="colorSurface">@color/surfaceWhite</item>
+        <item name="colorOnSurface">@color/textPrimary</item>
+        <item name="colorOutline">@color/brandPrimary</item>
+    </style>
+</resources>
